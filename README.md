@@ -5,7 +5,7 @@ Feedstock license: [BSD-3-Clause](https://github.com/conda-forge/py-shiny-feedst
 
 Home: https://github.com/posit-dev/py-shiny
 
-Package license: BSD-3-Clause AND MIT
+Package license: MIT
 
 Summary: A web development framework for Python.
 
@@ -209,7 +209,4 @@ Feedstock Maintainers
 * [@schloerke](https://github.com/schloerke/)
 * [@sugatoray](https://github.com/sugatoray/)
 * [@wch](https://github.com/wch/)
-
-
-<!-- dummy commit to enable rerendering -->
 
